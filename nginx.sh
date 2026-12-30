@@ -29,7 +29,7 @@ fi
 
 # 默认路径配置
 nginx_prefix="/usr/local/nginx"
-nginx_log_path="/usr/local/nginx/logs"
+nginx_log_path="/var/log/nginx"
 
 # 临时目录
 mkdir -p "$HOME/tmp_nginx_compile"
